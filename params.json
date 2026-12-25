@@ -244,7 +244,8 @@
       "customPromptMode": "APPEND_TO_GLOBAL"
     }
   },
-  "name": "Predicting churn",
+  "name": "Predicting churn for Administrator",
+  "projectStatus": "Sandbox",
   "imgPattern": 4,
   "metrics": {
     "probes": [],
