@@ -73,7 +73,7 @@
   "projectType": "REGULAR",
   "projectAppType": "REGULAR",
   "hasSetupSection": false,
-  "owner": "admin",
+  "owner": "young-sang.lee@dataiku.com",
   "permissionsVersion": "V2",
   "permissions": [],
   "additionalDashboardUsers": {
@@ -243,10 +243,15 @@
     },
     "cobuildSettings": {
       "customPromptMode": "APPEND_TO_GLOBAL"
+    },
+    "dssMcpServerSettings": {
+      "exposeAgents": "EXPOSE_NONE",
+      "exposeTools": "EXPOSE_NONE",
+      "chosenAgentIds": [],
+      "chosenToolIds": []
     }
   },
   "name": "Predicting churn for Administrator",
-  "projectStatus": "Sandbox",
   "imgPattern": 4,
   "metrics": {
     "probes": [],
